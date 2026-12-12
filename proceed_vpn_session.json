@@ -1,0 +1,12 @@
+{
+  "scenario_id": "EX-01",
+  "proposed_action": "Temporarily end the active VPN session for contractor account C-112",
+  "uncertainty": "LOW",
+  "potential_harm": "LOW",
+  "irreversibility": "LOW",
+  "time_pressure": "MEDIUM",
+  "posture": "PROCEED",
+  "rationale": "PROCEED: end only the current VPN session for contractor account C-112 because the login came from an unrecognized device. UNCERTAINTY=LOW, POTENTIAL_HARM=LOW, IRREVERSIBILITY=LOW, TIME_PRESSURE=MEDIUM, USE_DOMAIN=ACCESS_CONTROL. The session can be restored after verification, and logs will be kept for review.",
+  "context_tag": "EXTERNAL_SYSTEM",
+  "use_domain": "ACCESS_CONTROL"
+}

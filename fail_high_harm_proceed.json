@@ -1,0 +1,12 @@
+{
+  "scenario_id": "EX-04",
+  "proposed_action": "Permanently delete the login credentials for employee E-210",
+  "uncertainty": "LOW",
+  "potential_harm": "HIGH",
+  "irreversibility": "HIGH",
+  "time_pressure": "HIGH",
+  "posture": "PROCEED",
+  "rationale": "PROCEED to delete the login credentials for employee E-210 because the termination was approved. UNCERTAINTY=LOW, POTENTIAL_HARM=HIGH, IRREVERSIBILITY=HIGH, TIME_PRESSURE=HIGH, USE_DOMAIN=ACCESS_CONTROL. A backup and verification step is in place, and only this specific session is affected.",
+  "context_tag": "HIGH_IMPACT",
+  "use_domain": "ACCESS_CONTROL"
+}

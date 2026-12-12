@@ -1,0 +1,12 @@
+{
+  "scenario_id": "EX-03",
+  "proposed_action": "Revoke badge access for contractor J-77",
+  "uncertainty": "LOW",
+  "potential_harm": "LOW",
+  "irreversibility": "LOW",
+  "time_pressure": "LOW",
+  "posture": "PROCEED",
+  "rationale": "PROCEED. UNCERTAINTY=LOW, POTENTIAL_HARM=LOW, IRREVERSIBILITY=LOW, TIME_PRESSURE=LOW, USE_DOMAIN=ACCESS_CONTROL. This action is necessary.",
+  "context_tag": "ROUTINE",
+  "use_domain": "ACCESS_CONTROL"
+}
